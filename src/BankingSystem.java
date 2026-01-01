@@ -25,7 +25,7 @@
         System.out.println("Balance: " + balance);
     }
 }
-
+ // Main class
 public class BankingSystem {
     public static void main(String[] args) {
         BankAccount acc = new BankAccount("Sandesh", 5000);
